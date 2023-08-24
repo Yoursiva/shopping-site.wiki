@@ -1,19 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
- <head>
-  <meta charset="UTF-8">
-  <meta name="Generator" content="EditPlus®">
-  <meta name="Author" content="">
-  <meta name="Keywords" content="">
-  <meta name="Description" content="">
-  <link rel="stylesheet" href="CSS/style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
-  
-  <title>Shoping site</title>
- </head>
- <body>
-		<div class="maindiv">
+<div class="maindiv">
                   <div class="menublock">
                         <div id="logo">XRz Company</div>
                         <div class="search-container">
@@ -129,6 +114,5 @@
                         </div>
                   </div>
                   <div style="text-align: center;">CopyRights @2023 Xrz Company</div>
-		</div>
- </body>
-</html>
+</div>
+
